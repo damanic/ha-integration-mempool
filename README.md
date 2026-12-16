@@ -57,13 +57,18 @@ See the [Mining Break-Even kWh Price Template](mining-breakeven-template.md) for
 
 ## Installation
 
-### HACS
+### Marketplace
 
-1. Open HACS in your Home Assistant instance.
-2. Go to **Integrations** → **Custom repositories**.
-3. Add this repository URL and select **Integration** as the category.
-4. Search for **Mempool** and install it.
-5. Restart Home Assistant.
+Starting with Home Assistant 2026.11, you can install this extension using the Home Assistant **Marketplace**. 
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=damanic&repository=ha-integration-mempool&category=integration)
+
+Or add it by hand:
+
+1. Go to **Settings** → **Marketplace**.
+2. In the upper-right corner, select **Add from link**.
+3. Under **GitHub link**, enter `damanic/ha-integration-mempool` and select **Add**.
+4. Open the **Mempool** repository page and select **Install**
 
 ### Manual
 
