@@ -1,14 +1,14 @@
 # Contributing
 
-Contributions are welcome! Please open a pull request against the `main` branch.
+Contributions are welcome! Please open a pull request against the `master` branch.
 
 ## Development Setup
 
 1. Fork and clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/ha-mempool-integration.git
-   cd ha-mempool-integration
+   git clone https://github.com/<your-username>/ha-integration-mempool.git
+   cd ha-integration-mempool
    ```
 
 2. Create a feature branch:
@@ -50,7 +50,7 @@ Restart Home Assistant after each change.
 ## Submitting a Pull Request
 
 1. Push your branch to your fork.
-2. Open a pull request against `main` on the upstream repository.
+2. Open a pull request against `master` on the upstream repository.
 3. CI will automatically run HACS validation, hassfest, and linting checks — all must pass.
 4. Describe what your change does and why.
 
@@ -58,8 +58,8 @@ Restart Home Assistant after each change.
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| **Validate** | Push/PR to `main`, daily, manual | HACS validation and hassfest checks |
-| **Lint** | Push/PR to `main` | Ruff linting and format checks |
+| **Validate** | Push/PR to `master`, daily, manual | HACS validation and hassfest checks |
+| **Lint** | Push/PR to `master` | Ruff linting and format checks |
 
 ## License
 
