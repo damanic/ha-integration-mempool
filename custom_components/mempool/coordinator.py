@@ -30,7 +30,7 @@ class MempoolDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         """Fetch data from all endpoints concurrently."""
         try:
             results = await asyncio.gather(
-                self.client.async_get_fees_recommended(),
+                self.client.async_get_fees(),
                 self.client.async_get_mempool(),
                 self.client.async_get_tip_hash(),
                 self.client.async_get_difficulty_adjustment(),
